@@ -39,7 +39,7 @@
 }
 </script>
 <link rel="stylesheet" href="fonts.css">
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 
@@ -48,7 +48,7 @@
   <button class="nav-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
   <nav class="nav-links">
     <a href="#about">About</a>
-    <a href="#work">Credits</a>
+    <a href="#work">References</a>
     <a href="#casting">Casting</a>
     <a href="#portfolio">Portfolio</a>
     <a href="#profile">Skills</a>
@@ -65,7 +65,7 @@
     <h1><em>Karoline</em><br><em>Battermann</em></h1>
     <p class="roles">Actress <span>·</span> Model <span>·</span> Performer</p>
     <div class="hero-cta">
-      <a href="#work" class="btn">View credits</a>
+      <a href="#work" class="btn">View references</a>
       <a href="#contact" class="link-arrow">Casting &amp; booking</a>
     </div>
   </div>
@@ -78,16 +78,17 @@
 <section class="section about" id="about">
   <div class="section-head">
     <span class="num">01</span>
-    <h2>About</h2>
+    <h2>About me</h2>
   </div>
   <div class="about-grid">
     <figure class="photo about-photo" data-label="">
-      <img src="images/editorial-emotional-1.webp" alt="Karoline Battermann, editorial portrait" loading="lazy">
+      <img src="images/ganzkorper-1.webp" alt="Karoline Battermann, full-length studio photograph" loading="lazy">
     </figure>
     <div class="about-text">
-      <p class="lead">Actress and model from Berlin, moving from the runway into film and series.</p>
-      <p>Over the past two years I have worked on more than 60 jobs, from Berlin Fashion Week to film and series sets. Most recently I played a supporting role in a student film.</p>
-      <p>I also dance, run marathons and study medicine at Charité. I work in German and English.</p>
+      <p class="lead">Creative work, a scientific background and ambitious endurance sport: this combination defines what I do.</p>
+      <p>I am 24 years old, was born in Berlin and work as a model and actress. I am also a freelance performer and content creator. I have extensive experience on camera, on the runway and in live performance, and in working directly with clients and production teams. Over the past two years I have completed more than 60 assignments across film and television, commercial, fashion, runway and beauty.</p>
+      <p>Alongside this, I study medicine at Charité – Universitätsmedizin Berlin. My doctoral research is in clinical medicine, with a focus on metabolic health, nutrition and therapeutic fasting.</p>
+      <p>I am open, curious, ambitious and versatile. I value professional teams and projects to which I can contribute my personality and ideas as well as my presence on camera.</p>
     </div>
   </div>
 </section>
@@ -96,74 +97,128 @@
 <section class="section work" id="work">
   <div class="section-head">
     <span class="num">02</span>
-    <h2>Selected credits</h2>
+    <h2>References</h2>
   </div>
 
-  <div class="tabs" role="tablist" aria-label="Credits">
+  <div class="tabs" role="tablist" aria-label="References">
     <button role="tab" aria-selected="true" data-tab="film">Film &amp; TV</button>
     <button role="tab" aria-selected="false" data-tab="commercial">Commercial</button>
-    <button role="tab" aria-selected="false" data-tab="fashion">Fashion</button>
-    <button role="tab" aria-selected="false" data-tab="live">Live</button>
+    <button role="tab" aria-selected="false" data-tab="fashion">Fashion &amp; Runway</button>
+    <button role="tab" aria-selected="false" data-tab="live">Performance &amp; Events</button>
   </div>
 
   <div class="panel active" id="film" role="tabpanel">
-    <p class="panel-intro">Cinema, series and television, in German and English.</p>
-    <ul class="ref-list">
-      <li><span>Student film</span><em>Supporting role</em></li>
-      <li><span>ZDF</span><em>Series · Featured extra with dance</em></li>
-      <li><span>The Hunger Games: Sunrise on the Reaping</span><em>Feature film · Background</em></li>
-      <li><span>Netflix</span><em>Series · Background</em></li>
-      <li><span>Apple TV+</span><em>Series</em></li>
-      <li><span>ARD</span><em>Series · Background</em></li>
-      <li><span>“taff”</span><em>TV feature</em></li>
-      <li><span>“Date or Break”</span><em>BR · Entertainment format</em></li>
-      <li><span>“Experte für alles”</span><em>TV show · Background</em></li>
-      <li><span>Commercials &amp; social</span><em>Scripted speaking roles</em></li>
-    </ul>
+    <p class="panel-intro">Acting work for cinema, series and television, in scripted and improvised formats, in German and English.</p>
+    <div class="ref-group">
+      <h3>Film</h3>
+      <ul class="ref-list">
+        <li><span>Student film</span><em>Supporting role</em></li>
+        <li><span>The Hunger Games: Sunrise on the Reaping</span><em>Background actress</em></li>
+      </ul>
+    </div>
+    <div class="ref-group">
+      <h3>Series</h3>
+      <ul class="ref-list">
+        <li><span>ZDF</span><em>Featured extra</em></li>
+        <li><span>Netflix</span><em>Background actress</em></li>
+        <li><span>ARD</span><em>Background actress</em></li>
+        <li><span>Apple TV+</span><em>Series production</em></li>
+      </ul>
+    </div>
+    <div class="ref-group">
+      <h3>Television</h3>
+      <ul class="ref-list">
+        <li><span>taff</span><em>TV feature</em></li>
+        <li><span>Date or Break, BR</span><em>Entertainment format</em></li>
+        <li><span>Experte für alles</span><em>Background actress</em></li>
+      </ul>
+    </div>
+    <div class="ref-group">
+      <h3>Commercial</h3>
+      <ul class="ref-list">
+        <li><span>Advertising and social media productions</span><em>Scripted speaking roles</em></li>
+      </ul>
+    </div>
   </div>
+
   <div class="panel" id="commercial" role="tabpanel" hidden>
-    <p class="panel-intro">Campaigns, social films and beauty.</p>
-    <ul class="ref-list">
-      <li><span>Hama</span><em>Christmas campaign · Model &amp; talent</em></li>
-      <li><span>John Frieda</span><em>Reel</em></li>
-      <li><span>BRITA</span><em>TikTok · Background</em></li>
-      <li><span>Deutsche Bahn</span><em>Campaign · Background</em></li>
-      <li><span>Elevate Shoes</span><em>Reel</em></li>
-      <li><span>NARS</span><em>Masterclass · Beauty model</em></li>
-      <li><span>Charlotte Tilbury</span><em>Workshop · Beauty model</em></li>
-      <li><span>Oribe</span><em>Seminar · Hair model</em></li>
-      <li><span>Sony</span><em>Workshop · Model</em></li>
-      <li><span>Maitea</span><em>Jewellery · Lookbook</em></li>
-    </ul>
+    <p class="panel-intro">Photo and video productions for consumer, technology and beauty brands.</p>
+    <div class="ref-group">
+      <h3>Campaigns &amp; video</h3>
+      <ul class="ref-list">
+        <li><span>Hama</span><em>Christmas campaign, model and talent</em></li>
+        <li><span>Deutsche Bahn</span><em>Campaign, background actress</em></li>
+        <li><span>BRITA</span><em>Social media production, background actress</em></li>
+        <li><span>John Frieda</span><em>Social media production, model</em></li>
+        <li><span>Elevate Shoes</span><em>Social media production, model</em></li>
+      </ul>
+    </div>
+    <div class="ref-group">
+      <h3>Beauty &amp; brand events</h3>
+      <ul class="ref-list">
+        <li><span>NARS</span><em>Masterclass model</em></li>
+        <li><span>Charlotte Tilbury</span><em>Workshop model</em></li>
+        <li><span>Oribe</span><em>Hair seminar model</em></li>
+        <li><span>Sony</span><em>Workshop model</em></li>
+      </ul>
+    </div>
   </div>
+
   <div class="panel" id="fashion" role="tabpanel" hidden>
-    <p class="panel-intro">Runway, lookbooks and editorial.</p>
-    <ul class="ref-list">
-      <li><span>DAMUR</span><em>Runway · Berlin Fashion Week</em></li>
-      <li><span>SELVA</span><em>Runway · Berlin Fashion Week</em></li>
-      <li><span>Laura de Sousa</span><em>RAUM Berlin · Berlin Fashion Week</em></li>
-      <li><span>PLNGNS</span><em>RAUM Berlin · Berlin Fashion Week</em></li>
-      <li><span>DZHUS</span><em>Runway</em></li>
-      <li><span>Kordani</span><em>Runway</em></li>
-      <li><span>Aianadi</span><em>Runway</em></li>
-      <li><span>Kariem Youngblood</span><em>Runway</em></li>
-      <li><span>Naomi Tarazi</span><em>Runway · Lookbook</em></li>
-      <li><span>NEEK</span><em>Lookbook</em></li>
-      <li><span>KEYI Magazine</span><em>Editorial · ETERNAL</em></li>
-      <li><span>Zomorod Couture</span><em>Shooting</em></li>
-    </ul>
+    <p class="panel-intro">Runway shows, editorials and lookbooks for established and emerging designers.</p>
+    <div class="ref-group">
+      <h3>Berlin Fashion Week</h3>
+      <ul class="ref-list">
+        <li><span>DAMUR</span><em>Runway</em></li>
+        <li><span>SELVA</span><em>Runway</em></li>
+        <li><span>Laura de Sousa</span><em>RAUM Berlin</em></li>
+        <li><span>PLNGNS</span><em>RAUM Berlin</em></li>
+      </ul>
+    </div>
+    <div class="ref-group">
+      <h3>Runway</h3>
+      <ul class="ref-list">
+        <li><span>DZHUS</span><em>Runway</em></li>
+        <li><span>Kordani</span><em>Runway</em></li>
+        <li><span>Aianadi</span><em>Runway</em></li>
+        <li><span>Kariem Youngblood</span><em>Runway</em></li>
+        <li><span>Naomi Tarazi</span><em>Runway</em></li>
+      </ul>
+    </div>
+    <div class="ref-group">
+      <h3>Editorial &amp; lookbook</h3>
+      <ul class="ref-list">
+        <li><span>KEYI Magazine</span><em>Editorial, ETERNAL</em></li>
+        <li><span>NEEK</span><em>Lookbook</em></li>
+        <li><span>Naomi Tarazi</span><em>Lookbook</em></li>
+        <li><span>Maitea</span><em>Jewellery lookbook</em></li>
+        <li><span>Zomorod Couture</span><em>Photo shoot</em></li>
+      </ul>
+    </div>
   </div>
+
   <div class="panel" id="live" role="tabpanel" hidden>
-    <p class="panel-intro">Performance, walking acts and hosting.</p>
-    <ul class="ref-list">
-      <li><span>Hamburger Bahnhof</span><em>Art installation · Performer</em></li>
-      <li><span>The Alterverse Fashion Theatre</span><em>Conceptual show</em></li>
-      <li><span>Waterfront Bremen</span><em>Walking act · Angel</em></li>
-      <li><span>Fruit Logistica, ITB, InnoTrans</span><em>Trade fair host</em></li>
-      <li><span>VIP hosting</span><em>Guest relations &amp; accreditation</em></li>
-      <li><span>Hospitality &amp; bar</span><em>Many years of experience</em></li>
-    </ul>
+    <p class="panel-intro">Performance and event work, from contemporary art to international trade fairs.</p>
+    <div class="ref-group">
+      <h3>Performance</h3>
+      <ul class="ref-list">
+        <li><span>Hamburger Bahnhof</span><em>Art installation, performer</em></li>
+        <li><span>The Alterverse Fashion Theatre</span><em>Conceptual fashion show</em></li>
+        <li><span>Waterfront Bremen</span><em>Walking act</em></li>
+      </ul>
+    </div>
+    <div class="ref-group">
+      <h3>Events</h3>
+      <ul class="ref-list">
+        <li><span>Fruit Logistica</span><em>Trade fair hostess</em></li>
+        <li><span>ITB Berlin</span><em>Trade fair hostess</em></li>
+        <li><span>InnoTrans</span><em>Trade fair hostess</em></li>
+        <li><span>VIP events</span><em>Guest relations and accreditation</em></li>
+        <li><span>Hospitality and bar</span><em>Extensive experience</em></li>
+      </ul>
+    </div>
   </div>
+
 </section>
 
 <!-- CASTING -->
@@ -236,26 +291,26 @@
 <section class="section profile" id="profile">
   <div class="section-head">
     <span class="num">05</span>
-    <h2>What I bring to a role</h2>
+    <h2>Skills &amp; background</h2>
   </div>
 
   <div class="pillars">
     <article class="pillar">
-      <h3>Movement</h3>
-      <p>Experienced in ballet, jazz and heels dance. Repeat Berlin Marathon runner, most recently in 2026, and HYROX athlete.</p>
+      <h3>Sport &amp; dance</h3>
+      <p>Long-distance runner and HYROX athlete with regular strength and endurance training. Multiple Berlin Marathon finisher, most recently in 2026. Dance experience in ballet, jazz and heels.</p>
     </article>
     <article class="pillar">
       <h3>Medicine</h3>
-      <p>Medical student and doctoral researcher at Charité. Clinical settings and scientific language are familiar ground.</p>
+      <p>Medical student at Charité with doctoral research on fasting, exercise and metabolic health. Able to present medical content with professional understanding, on screen and in healthcare campaigns.</p>
     </article>
     <article class="pillar">
-      <h3>Production</h3>
-      <p>I also write, storyboard and edit short-form video, so I understand what a crew needs from a take.</p>
+      <h3>Content</h3>
+      <p>Freelance content creator with experience in scripting, storyboarding, filming and editing. Working student in social media management at emfaktor, in health communication.</p>
     </article>
   </div>
 
   <div class="skills">
-    <h3>Skills</h3>
+    <h3>Additional skills</h3>
     <ul class="chips">
       <li>Acting</li><li>Improvisation</li><li>Speaking to camera</li><li>Presenting</li><li>Ballet</li><li>Jazz dance</li><li>Heels dance</li><li>Runway</li><li>Running</li><li>HYROX</li><li>Pilates</li><li>Indoor cycling</li>
     </ul>
@@ -274,12 +329,12 @@
 <section class="section contact" id="contact">
   <div class="contact-inner">
     <p class="eyebrow">Casting &amp; booking</p>
-    <h2>Have a <em>role</em><br>in mind?</h2>
-    <p>I am looking for character roles in film and series, including international productions. I am also available for commercials, fashion and live performance.</p>
+    <h2>Let’s work <em>together</em>.</h2>
+    <p>Available for film and series roles, commercials, fashion and editorial, international campaigns and live performance.</p>
     <div class="contact-links">
       <a class="btn" href="mailto:karolinebattermann@hotmail.de">karolinebattermann@hotmail.de</a>
       <a class="link-arrow light" href="https://www.instagram.com/karoline.josephine/" target="_blank" rel="noopener">Instagram · @karoline.josephine</a>
-      <span class="small">You can also book me through my agencies.</span>
+      <span class="small">Bookings are also possible through my agencies.</span>
     </div>
   </div>
 </section>

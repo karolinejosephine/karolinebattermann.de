@@ -208,3 +208,13 @@ em{font-style:italic}
 .legal-main h2{font-size:1.15rem; font-weight:400; letter-spacing:0; margin:2.25rem 0 .6rem}
 .legal-main p{color:#3e3a34; margin:0 0 1rem; font-size:.95rem}
 .legal-main a{color:var(--pink-ink); overflow-wrap:anywhere}
+
+/* References, CV layout */
+.ref-group{display:grid; grid-template-columns:minmax(10rem,.32fr) 1fr; gap:0 clamp(2rem,5vw,5rem); margin-bottom:2.75rem}
+.ref-group:last-child{margin-bottom:0}
+.ref-group h3{font-family:var(--sans); font-size:.82rem; font-weight:500; letter-spacing:0; line-height:1.4; color:var(--pink-ink); padding-top:1.3rem}
+.ref-group .ref-list{grid-template-columns:1fr; border-top:1px solid var(--line)}
+.ref-group .ref-list li{padding:.95rem 0}
+.ref-group .ref-list span{font-size:1.15rem}
+@media (max-width:760px){.ref-group{grid-template-columns:1fr} .ref-group h3{padding:0 0 .7rem}}
+@media (max-width:520px){.tabs{display:grid; grid-template-columns:auto auto; justify-content:space-between; gap:.75rem 1rem} .tabs button{letter-spacing:.08em; padding-bottom:.6rem; text-align:left; justify-self:start}}
